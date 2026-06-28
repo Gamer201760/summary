@@ -31,8 +31,8 @@ AI-агент, автоматизирующий очистку и подгото
 
 ## Навыки
 
-- **Языки:** Python, Go, SQL
-- **Веб и API:** FastAPI, Flask, Django, gRPC, REST API, Protobuf, SQLAlchemy
+- **Языки:** Python, SQL
+- **Веб и API:** FastAPI, gRPC, REST API, Protobuf, SQLAlchemy
 - **Данные и брокеры:** PostgreSQL, Redis, Apache Kafka, MongoDB, Qdrant
 - **Инфраструктура:** Docker, Docker Compose, CI/CD, S3 и MinIO, Cloud Functions, Serverless
 - **Мониторинг:** OpenTelemetry, Prometheus, Grafana, Jaeger, Loki
